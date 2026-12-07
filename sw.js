@@ -1,5 +1,5 @@
 /* Stratolume service worker: app shell caching for offline play. */
-const CACHE = 'sts-v26';
+const CACHE = 'sts-v27';
 const ASSETS = [
   './',
   './index.html',
